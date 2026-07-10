@@ -36,6 +36,17 @@ console.log((3+2)*5%3);
 console.log(+true);
 console.log(+"");
 
+let num1, num2, num3
+num1 = num2 = num3 = 2+2
+
+let gameCounter = 100
+//gameCounter++
+console.log(++gameCounter);
+//Prefix = first increment then use 
+//postfix = first use then increment
+
+
+
 
 
 
